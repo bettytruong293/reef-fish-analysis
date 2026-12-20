@@ -117,5 +117,11 @@ Detailed findings are in notebook 02. Cleaning decisions:
 16. Long-term trends for NSW, Tasmania, WA and Victoria; SA treated with
     caution; Queensland short-term only (no sites with 10+ years)
 
+## 2026-12-21: Cleaning (notebook 03)
+- Applied decisions 1 to 6 and 9. Log in notebook 03: 99.8% of Australian rows kept.
+- Added fish_group (Bony fish / Sharks and rays) and long_term_site (502 sites).
+- Saved data/processed/reef_fish_clean.pkl: shape (1549127, 29).
+
+
 
 --- 
