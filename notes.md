@@ -76,7 +76,7 @@ project focuses on Python, statistics and visualisation.
 - Decision: keep all countries in the combined file; filter to Australia in the cleaning notebook, so the raw combined data stays complete.
 
 **Programs**
-- 5 survey programs in the data, including RLS (Reef Life Survey) and ATRC (e.g. Maria Island, Tasmania, from 1992). To check in quality checks whether methods differ between programs.
+- 5 survey programs in the data, including RLS (Reef Life Survey) and ATRC (e.g. Maria Island, Tasmania, from 1992). All 5 programs use method 1, so they are comparable (see 2026-12-15).
 
 **Combining and type conversion**
 - Combined both files into one table with a source_file column (A or B). 1,923,846 rows, matches A + B, so nothing was lost or duplicated.
@@ -90,15 +90,32 @@ project focuses on Python, statistics and visualisation.
 - 4,877 site codes but 4,849 site names: some sites share names, so use site_code as the site identifier
 
 **Saved**
-- data/processed/reef_fish_typed.pkl: shape (1923846, 30). Notebook 02 loads from this.
+- data/processed/reef_fish_data.pkl: shape (1923846, 30). Notebook 02 loads from this.
+
+## 2026-12-15: Quality checks (notebook 02)
+Detailed findings are in notebook 02. Cleaning decisions:
+
+1. Keep Australia only
+2. Keep method 1 only (drops 527 method 10 rows, ATRC)
+3. Keep fish only: Actinopterygii, Teleostei, Actinopteri, Elasmobranchii
+   (drops 2,827 non-fish rows)
+4. Drop the 196 exact duplicate rows; keep split records (survey sums combine them)
+5. Drop the 1 row with total = 0
+6. Treat visibility = 0 and depth = 0 as missing
+7. Exclude size_class = 0 (653 rows) from the big-fish question only
+8. Exclude missing biomass (~3,900 rows) from biomass totals only
+9. Use site latitude / longitude, not survey_latitude / survey_longitude
+10. Use site_code (not site_name) to identify sites
+11. Survey effort is uneven, so compare averages per survey, never yearly totals
+12. No national trend from 1992 (before ~2004 it is mostly Tasmania). Analyse
+    trends by state, or from about 2006 for a multi-state view
+13. Leave NT, Christmas Island and Other Territories out of state comparisons
+    (too few surveys)
+14. Exclude 2026 from yearly trends (partial year, data ends September)
+15. Q2 uses only sites surveyed in 5+ different years (502 sites), so trends
+    compare the same sites over time
+16. Long-term trends for NSW, Tasmania, WA and Victoria; SA treated with
+    caution; Queensland short-term only (no sites with 10+ years)
+
 
 --- 
-
-## To check next
-- Which other countries are in the data
-- Missing values in each column (null rates)
-- Confirm survey_latitude / survey_longitude are empty across the whole file
-- Programs (5) and method codes: what each means, rows per value, and whether methods are comparable across programs
-- How many sites were surveyed in 5+ different years (decides whether Q2 works)
-- Which non-fish phyla are present, and whether to exclude them
-
