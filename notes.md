@@ -146,5 +146,13 @@ Detailed findings are in notebook 02. Cleaning decisions:
 - outputs/figures/q1_site_map.png
 - outputs/maps/q1_site_biomass_map.html
 
+## 2026-12-22: Q2, trends at long-term sites (notebook 05)
+19. State-years need at least 10 sites (outliers in Victoria 2008 and 2025 had 9)
+20. Trends use relative biomass: each site-year divided by that site's median
+21. Trend test: linear regression per state; significant if p < 0.05
+
+**Finding:** significant increases in Tasmania (+0.16/decade, p = 0.001) and Victoria
+(+0.26/decade, p = 0.008); NSW and WA stable; SA borderline decline (p = 0.050);
+Queensland unclear (11 years).
 
 --- 
