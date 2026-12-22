@@ -112,16 +112,39 @@ Detailed findings are in notebook 02. Cleaning decisions:
 13. Leave NT, Christmas Island and Other Territories out of state comparisons
     (too few surveys)
 14. Exclude 2026 from yearly trends (partial year, data ends September)
-15. Q2 uses only sites surveyed in 5+ different years (502 sites), so trends
-    compare the same sites over time
-16. Long-term trends for NSW, Tasmania, WA and Victoria; SA treated with
-    caution; Queensland short-term only (no sites with 10+ years)
+15. Q2 uses only sites surveyed in 5+ different years (502 sites), so trends compare the same sites over time
+16. Long-term trends for NSW, Tasmania, WA and Victoria; SA treated with caution; Queensland short-term only (no sites with 10+ years)
+17. Ecoregions need at least 30 surveys to be compared (20 ecoregions qualify)
 
 ## 2026-12-21: Cleaning (notebook 03)
 - Applied decisions 1 to 6 and 9. Log in notebook 03: 99.8% of Australian rows kept.
 - Added fish_group (Bony fish / Sharks and rays) and long_term_site (502 sites).
 - Saved data/processed/reef_fish_clean.pkl: shape (1549127, 29).
 
+
+## 2026-12-22: Q1, biomass by ecoregion (notebook 04)
+
+**Decisions**
+17. Ecoregions need at least 30 surveys to be compared (20 ecoregions qualify)
+18. Q1 uses median biomass per survey (sum of biomass per survey, in kg).
+    Missing biomass is skipped automatically by the sum.
+
+**Finding**
+- Biomass per survey is about 10x higher on warm northern and subtropical reefs
+  than in the cool south (e.g. Torres Strait / Northern GBR 51.6 kg vs Bassian 5.2 kg)
+- Realm labels don't split cleanly: Tweed-Moreton is "temperate" but ranks 2nd.
+  Biomass follows water temperature rather than a tropical/temperate label.
+- This is geography, not reef health. Health is assessed in Q2.
+
+**Technical notes**
+- 31,267 Australian surveys; 2,797 sites, grouped into 4 biomass bands for the map
+- CARTO map tiles now need an API key, so the map uses Esri.WorldGrayCanvas
+- Folium map displays inside the notebook; saved HTML also opens in a browser
+
+**Outputs**
+- outputs/figures/q1_biomass_by_ecoregion.png
+- outputs/figures/q1_site_map.png
+- outputs/maps/q1_site_biomass_map.html
 
 
 --- 
