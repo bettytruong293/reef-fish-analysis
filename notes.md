@@ -150,9 +150,18 @@ Detailed findings are in notebook 02. Cleaning decisions:
 19. State-years need at least 10 sites (outliers in Victoria 2008 and 2025 had 9)
 20. Trends use relative biomass: each site-year divided by that site's median
 21. Trend test: linear regression per state; significant if p < 0.05
+22. Q4 (dive guide) replaces the optional diversity question. "Only found in one region" requires a species to be seen in at least 20 surveys.
 
 **Finding:** significant increases in Tasmania (+0.16/decade, p = 0.001) and Victoria
 (+0.26/decade, p = 0.008); NSW and WA stable; SA borderline decline (p = 0.050);
 Queensland unclear (11 years).
+
+## 2026-12-23: Q3, big fish share (notebook 06)
+23. Big fish = size_class 30 cm and over; 353 Australian rows with no size excluded
+24. Big fish trend uses the difference from each site's median share (percentage
+    points), not a ratio, because shares can be 0%
+
+**Finding:** no state shows a decline in big fish. NSW big fish share rose
++2.6 points per decade (p = 0.005); Tasmania and Victoria move in cycles; others stable.
 
 --- 
