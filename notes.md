@@ -28,16 +28,12 @@ project focuses on Python, statistics and visualisation.
 
 **Environment**
 - Windows on ARM laptop, Python virtual environment (.venv)
-- pyarrow will not install (no ready-made version for Windows ARM), so Parquet
-  is not available. Using pickle (.pkl) for processed files instead.
-- pandas 3 installed: use .loc for assignments, because chained assignment
-  no longer changes the original table
+- pyarrow will not install (no ready-made version for Windows ARM), so Parquet is not available. Using pickle (.pkl) for processed files instead.
+- pandas 3 installed: use .loc for assignments, because chained assignment no longer changes the original table
 
 **First look at the data (Excel sample)**
-- Excel shows survey_id in scientific notation (9.1E+08), which risks rounding IDs.
-  Decision: never save the CSV from Excel; always load in Python with dtype=str.
-- Excel displays dates ambiguously (8/1/2016). The raw survey_date is
-  YYYY-MM-DD, so the raw text is used.
+- Excel shows survey_id in scientific notation (9.1E+08), which risks rounding IDs. Decision: never save the CSV from Excel; always load in Python with dtype=str.
+- Excel displays dates ambiguously (8/1/2016). The raw survey_date is YYYY-MM-DD, so the raw text is used.
 
 ---
 
@@ -130,10 +126,8 @@ Detailed findings are in notebook 02. Cleaning decisions:
     Missing biomass is skipped automatically by the sum.
 
 **Finding**
-- Biomass per survey is about 10x higher on warm northern and subtropical reefs
-  than in the cool south (e.g. Torres Strait / Northern GBR 51.6 kg vs Bassian 5.2 kg)
-- Realm labels don't split cleanly: Tweed-Moreton is "temperate" but ranks 2nd.
-  Biomass follows water temperature rather than a tropical/temperate label.
+- Biomass per survey is about 10x higher on warm northern and subtropical reefs than in the cool south (e.g. Torres Strait / Northern GBR 51.6 kg vs Bassian 5.2 kg)
+- Realm labels don't split cleanly: Tweed-Moreton is "temperate" but ranks 2nd. Biomass follows water temperature rather than a tropical/temperate label.
 - This is geography, not reef health. Health is assessed in Q2.
 
 **Technical notes**
@@ -158,10 +152,16 @@ Queensland unclear (11 years).
 
 ## 2026-12-23: Q3, big fish share (notebook 06)
 23. Big fish = size_class 30 cm and over; 353 Australian rows with no size excluded
-24. Big fish trend uses the difference from each site's median share (percentage
-    points), not a ratio, because shares can be 0%
+24. Big fish trend uses the difference from each site's median share (percentage points), not a ratio, because shares can be 0%
 
 **Finding:** no state shows a decline in big fish. NSW big fish share rose
 +2.6 points per decade (p = 0.005); Tasmania and Victoria move in cycles; others stable.
+
+## 2026-12-24: Q4, dive guide (notebook 07)
+- Variety: Torres Strait / Northern GBR highest (62 species per dive); Bassian lowest (7)
+- Sharks and rays: Tweed-Moreton 51% and Manning-Hawkesbury 47% of dives, mostly wobbegongs and grey nurse sharks
+- 35 species seen regularly in only one region; 21 at Lord Howe and Norfolk Islands (top: doubleheader, 478 dives)
+- Victoria: Beware Reef (East Gippsland) richest; Port Phillip Bay sites match Wilsons Promontory
+
 
 --- 
