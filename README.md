@@ -4,10 +4,10 @@ A Python analysis of 34 years of diver surveys on Australian reefs (1992 to 2026
 
 ## Key findings
 
-1. **Fish biomass is about 10 times higher on warm northern reefs than in the cool south.** Median biomass per survey is 51.6 kg in the Torres Strait and Northern Great Barrier Reef, against 5.2 kg in Bassian (Victoria and Tasmania). Biomass follows water temperature, falling steadily from the tropical north and subtropical east to the south.
+1. **Fish biomass is about 10 times higher on warm northern reefs than in the cool south.** Median biomass per survey is 51.6 kg in the Torres Strait and Northern Great Barrier Reef, against 5.2 kg in Bassian (Victoria and Tasmania). Biomass generally falls from the tropical north and subtropical east to the south, a pattern consistent with water temperature (not measured in this dataset).
 2. **No state shows a significant decline in fish biomass at long-term sites.** Tasmania (+16% per decade over 33 years, p = 0.001) and Victoria (+26% per decade, p = 0.008) show significant increases. New South Wales and Western Australia are stable. South Australia shows a borderline decline (p = 0.050, 13 years) that needs more data to confirm.
 3. **Big fish (30 cm and over) are not declining in any state.** In New South Wales, the share of biomass from big fish rose by 2.6 percentage points per decade (p = 0.005), even though total biomass was stable: the mix shifted towards larger fish.
-4. **For divers, variety and sharks peak in different places.** The Torres Strait and Northern Great Barrier Reef average 62 fish species per dive, against 7 in Bassian. But the best chance of seeing a shark or ray is on the subtropical east coast: 51% of dives at Tweed-Moreton (Gold Coast to Byron Bay) and 47% at Manning-Hawkesbury (Sydney to Port Stephens), mostly wobbegongs and grey nurse sharks.
+4. **For divers, variety and sharks peak in different places.** The Torres Strait and Northern Great Barrier Reef have a median of 62 fish species per dive, against 7 in Bassian. But the best chance of seeing a shark or ray is on the subtropical east coast: 51% of dives at Tweed-Moreton (Gold Coast to Byron Bay) and 47% at Manning-Hawkesbury (central NSW coast). At Tweed-Moreton, most records are wobbegongs and grey nurse sharks.
 5. **Lord Howe and Norfolk Islands are home to 21 of the 35 fish seen regularly in only one region**, led by the doubleheader wrasse (seen on 478 dives, all there).
 
 ## Questions
@@ -25,7 +25,7 @@ A Python analysis of 34 years of diver surveys on Australian reefs (1992 to 2026
 
 - Highest medians: Gulf of Papua 90.3 kg (only 44 surveys), Tweed-Moreton 66.0 kg, Arnhem Coast 53.6 kg, Torres Strait and Northern Great Barrier Reef 51.6 kg
 - Lowest: Western Bassian 5.1 kg and Bassian 5.2 kg (10,060 surveys, the most reliable estimate)
-- Tweed-Moreton is classed as temperate but ranks second, so biomass tracks water temperature rather than a simple tropical/temperate label
+- Tweed-Moreton is classed as temperate but ranks second, so the pattern is a north to south gradient rather than a simple tropical/temperate split
 - This reflects natural geography, not reef health. Health is assessed in Q2 as change over time at the same sites.
 
 ![Median biomass by site](outputs/figures/q1_site_map.png)
@@ -51,7 +51,7 @@ Change is in relative biomass, where 1.0 is a typical year for each site, so +0.
 
 - On a typical survey, 34% of fish biomass comes from fish 30 cm and over
 - New South Wales: +2.6 percentage points per decade (p = 0.005), the only significant trend
-- Tasmania and Victoria move in cycles rather than a steady trend (Tasmania peaked at +19 points in 2020). Their biomass increases in Q2 came from fish of all sizes.
+- Tasmania and Victoria move in cycles rather than a steady trend (Tasmania peaked at +19 points in 2020). Their biomass increases in Q2 were not matched by a steady rise in the big fish share.
 - No state shows a decline
 
 ## Q4: A dive guide to Australian reefs (2016 to 2025)
@@ -60,7 +60,7 @@ Change is in relative biomass, where 1.0 is a typical year for each site, so +0.
 
 - **Most variety:** Torres Strait and Northern Great Barrier Reef (62 species per dive), Exmouth to Broome (53.5), Central and Southern Great Barrier Reef (53)
 - **Best shark and ray chances:** Tweed-Moreton (51% of dives) and Manning-Hawkesbury (47%), compared with 11.5% on the Central and Southern Great Barrier Reef
-- **Signature fish:** 35 species were seen regularly (20+ dives) in only one ecoregion. Lord Howe and Norfolk Islands have 21 of them, including the doubleheader (478 dives) and Norfolk cardinalfish (424). Others include the blue-lined hulafish in south-west WA (277 dives).
+- **Signature fish:** 35 species were seen regularly (20+ dives) in only one ecoregion. Lord Howe and Norfolk Islands have 21 of them, including the doubleheader (478 dives) and Norfolk cardinalfish (424). Others include the bluelined hulafish in south-west WA (277 dives).
 - **Best sites near Melbourne:** Beware Reef in East Gippsland is the richest in Victoria (31 and 27 species per dive at its two sites), about 5 hours' drive from Melbourne, then a boat trip. Port Phillip Bay and Mornington Peninsula sites (Blairgowrie Breakwater, Popes Eye, the P.S. Ozone wreck), about 1 to 1.5 hours away, match Wilsons Promontory (about 3 hours) at 16 to 17 species per dive.
 
 ![Top 10 Victorian dive sites](outputs/figures/q4_top_victorian_sites.png)
