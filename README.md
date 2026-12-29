@@ -61,7 +61,7 @@ Change is in relative biomass, where 1.0 is a typical year for each site, so +0.
 - **Most variety:** Torres Strait and Northern Great Barrier Reef (62 species per dive), Exmouth to Broome (53.5), Central and Southern Great Barrier Reef (53)
 - **Best shark and ray chances:** Tweed-Moreton (51% of dives) and Manning-Hawkesbury (47%), compared with 11.5% on the Central and Southern Great Barrier Reef
 - **Signature fish:** 35 species were seen regularly (20+ dives) in only one ecoregion. Lord Howe and Norfolk Islands have 21 of them, including the doubleheader (478 dives) and Norfolk cardinalfish (424). Others include the blue-lined hulafish in south-west WA (277 dives).
-- **Best sites near Melbourne:** Beware Reef in East Gippsland is the richest in Victoria (31 and 27 species per dive at its two sites), about 4 to 5 hours from Melbourne. Port Phillip Bay and Mornington Peninsula sites (Blairgowrie Breakwater, Popes Eye, the P.S. Ozone wreck), about 1 to 1.5 hours away, match Wilsons Promontory (about 3 hours) at 16 to 17 species per dive.
+- **Best sites near Melbourne:** Beware Reef in East Gippsland is the richest in Victoria (31 and 27 species per dive at its two sites), about 5 hours' drive from Melbourne, then a boat trip. Port Phillip Bay and Mornington Peninsula sites (Blairgowrie Breakwater, Popes Eye, the P.S. Ozone wreck), about 1 to 1.5 hours away, match Wilsons Promontory (about 3 hours) at 16 to 17 species per dive.
 
 ![Top 10 Victorian dive sites](outputs/figures/q4_top_victorian_sites.png)
 
