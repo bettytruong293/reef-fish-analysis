@@ -127,7 +127,7 @@ Detailed findings are in notebook 02. Cleaning decisions:
 
 **Finding**
 - Biomass per survey is about 10x higher on warm northern and subtropical reefs than in the cool south (e.g. Torres Strait / Northern GBR 51.6 kg vs Bassian 5.2 kg)
-- Realm labels don't split cleanly: Tweed-Moreton is "temperate" but ranks 2nd. Biomass follows water temperature rather than a tropical/temperate label.
+- Realm labels don't split cleanly: Tweed-Moreton is "temperate" but ranks 2nd. Biomass falls from north to south, consistent with water temperature (not measured).
 - This is geography, not reef health. Health is assessed in Q2.
 
 **Technical notes**
@@ -159,7 +159,7 @@ Queensland unclear (11 years).
 
 ## 2026-12-24: Q4, dive guide (notebook 07)
 - Variety: Torres Strait / Northern GBR highest (62 species per dive); Bassian lowest (7)
-- Sharks and rays: Tweed-Moreton 51% and Manning-Hawkesbury 47% of dives, mostly wobbegongs and grey nurse sharks
+- Sharks and rays: Tweed-Moreton 51% (mostly wobbegongs and grey nurse sharks) and Manning-Hawkesbury 47% of dives
 - 35 species seen regularly in only one region; 21 at Lord Howe and Norfolk Islands (top: doubleheader, 478 dives)
 - Victoria: Beware Reef (East Gippsland) richest; Port Phillip Bay sites match Wilsons Promontory
 
